@@ -1,6 +1,6 @@
 # Personal / Family Face Recognition System
 
-Capstone build for Week 8 (AI/ML Crash Course — Mr. Harry).
+Capstone build for Week 8 of an AI/ML crash course. The Jupyter notebook in this repo is the exploratory analysis that led to the pipeline in `src/`.
 A simple, working AI system that detects faces and recognizes selected
 individuals (yourself + consenting family members) from labelled photos.
 
@@ -141,7 +141,7 @@ not a bug in the detection/embedding code.
 ## Project structure
 
 ```
-face_recognition_system/
+capstone-project/
 ├── dataset/              # your labelled training photos (add your own)
 │   ├── Myself/
 │   ├── Mother/
